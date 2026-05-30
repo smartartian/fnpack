@@ -1,0 +1,14 @@
+services:
+  minio:
+    image: swr.cn-north-4.myhuaweicloud.com/ddn-k8s/docker.io/minio/minio:RELEASE.2022-11-17T23-20-09Z
+    container_name: minio-fnos
+    restart: unless-stopped
+    ports:
+      - "9010:9000"
+      - "9011:9001"
+    environment:
+      - MINIO_ROOT_USER=minioadmin
+      - MINIO_ROOT_PASSWORD=minioadmin
+    volumes:
+      - "/var/apps/minio-fnos/shares/minio-fnos/data:/data"
+    command: server /data --console-address ":9001"

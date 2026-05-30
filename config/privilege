@@ -1,0 +1,8 @@
+{
+    "defaults":
+    {
+        "run-as": "package"
+    },
+    "username": "docker-minio-fnos",
+    "groupname": "docker-minio-fnos"
+}

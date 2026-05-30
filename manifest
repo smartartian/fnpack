@@ -1,0 +1,10 @@
+appname               = minio-fnos
+version               = 1.0.0
+display_name          = MinIO
+desc                  = MinIO is a High-Performance Object Storage released under GNU Affero General Public License v3.0. It is API compatible with Amazon S3 cloud storage service.
+arch                  = x86_64
+source                = thirdparty
+maintainer            = MinIO, Inc.
+distributor           = community
+desktop_uidir         = ui
+desktop_applaunchname = minio-fnos.Application

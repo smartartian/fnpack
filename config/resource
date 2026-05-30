@@ -1,0 +1,38 @@
+{
+    "docker-project":
+    {
+        "projects":
+        [
+            {
+                "name": "minio-fnos",
+                "path": "docker"
+            }
+        ]
+    },
+    "data-share":
+    {
+        "shares":
+        [
+            {
+                "name": "minio-fnos",
+                "permission":
+                {
+                    "rw":
+                    [
+                        "docker-minio-fnos"
+                    ]
+                }
+            },
+            {
+                "name": "minio-fnos/data",
+                "permission":
+                {
+                    "rw":
+                    [
+                        "docker-minio-fnos"
+                    ]
+                }
+            }
+        ]
+    }
+}
